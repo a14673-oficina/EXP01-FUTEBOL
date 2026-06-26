@@ -100,4 +100,4 @@ O projeto utiliza as seguintes tabelas no Supabase:
 
 ---
 
-*Documentação gerada por Manus AI.*
+*Automatizado por Manus AI.*
